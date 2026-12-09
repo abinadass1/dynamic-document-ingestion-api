@@ -1,0 +1,49 @@
+﻿# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Uploaded and processed documents
+data/uploads/*
+data/processed/*
+!data/uploads/.gitkeep
+!data/processed/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local Qdrant database
+qdrant_data/
+
+# Local virtual environment created by README setup
+env/
+
+data/ocr_review/
+
+# Local environments and backup files
+.venv-local/
+backups/
+README_backup.md
+invalid_upload.jpg

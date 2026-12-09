@@ -1,0 +1,8 @@
+﻿-r requirements.txt
+
+# Testing
+pytest==9.2.0
+httpx==0.29.0
+
+# Manual test UI (streamlit run streamlit_app.py)
+streamlit
